@@ -1,0 +1,117 @@
+/* PROJECTS SECTION */
+.projects {
+  padding: 100px 8%; /* same as skills padding */
+  min-height: 100vh;
+  background: linear-gradient(135deg, #05060f, #0b1d3a, #2a0845); /* SAME AS SKILLS */
+  color: white;
+  position: relative;
+  overflow: hidden;
+}
+
+/* TITLE */
+.projects-title {
+  text-align: center;
+  font-size: 48px;
+  margin-bottom: 70px; /* same as skills */
+}
+
+.projects-title span {
+  background: linear-gradient(135deg, #4cc9f0, #c77dff); /* same gradient as skills */
+  -webkit-background-clip: text;
+  color: transparent;
+}
+
+/* GRID → 2 x 2 */
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 40px; /* similar to skills gap */
+  max-width: 1100px;
+  margin: auto;
+}
+
+/* PROJECT CARD */
+.project-card {
+  background: rgba(255, 255, 255, 0.05); /* same light transparent glass effect as skills */
+  backdrop-filter: blur(12px); /* same blur effect */
+  border-radius: 18px;
+  padding: 25px 20px; /* similar padding to skill cards */
+  text-align: center;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  transition: all 0.35s ease;
+  cursor: pointer;
+  position: relative;
+  overflow: hidden;
+}
+
+.project-card:hover {
+  transform: translateY(-10px) scale(1.03); /* same hover as skills card */
+  box-shadow: 0 0 30px rgba(76, 201, 240, 0.4); /* same hover glow color */
+}
+
+/* TEXT */
+.project-card h3 {
+  font-size: 22px;
+  font-weight: 600;
+  margin-bottom: 14px; /* same spacing as skill-name */
+}
+
+.project-card p {
+  color: #ddd;
+  font-size: 15px;
+  line-height: 1.6;
+  margin-bottom: 20px;
+}
+
+/* BUTTON */
+.project-btn {
+  display: inline-block;
+  padding: 10px 22px;
+  border-radius: 25px;
+  background: linear-gradient(135deg, #4cc9f0, #c77dff); /* match skills gradient */
+  color: white;
+  text-decoration: none;
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+.project-btn:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 15px rgba(76, 201, 240, 0.6); /* match skills glow */
+}
+
+/* BACKGROUND GLOW (like skills) */
+.projects .bg-circle {
+  position: absolute;
+  width: 220px;
+  height: 220px;
+  border-radius: 50%;
+  filter: blur(100px);
+  opacity: 0.5;
+}
+
+.projects .pink {
+  background: #c77dff;
+  top: 10%;
+  left: -100px;
+}
+
+.projects .blue {
+  background: #4cc9f0;
+  bottom: 10%;
+  right: -100px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 1200px) {
+  .projects-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .projects-grid {
+    grid-template-columns: 1fr;
+    gap: 25px;
+  }
+}
